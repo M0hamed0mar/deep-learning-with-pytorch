@@ -1,0 +1,26 @@
+# Course videos and thumbnails are published on YouTube, not in this repository
+Videos/
+videos/
+images/
+Imges/
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local helper script and an old file from the previous deployment notebook
+publish_repo.ps1
+datasets/telecom_new_customers_deployment.csv
+Datasets/telecom_new_customers_deployment.csv
