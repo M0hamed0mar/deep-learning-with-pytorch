@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/playlist-cover.png" alt="Deep Learning with PyTorch - Code 2 AI" width="100%">
-</p>
-
 # Deep Learning with PyTorch
 
 A complete, hands-on course that takes you from the core ideas of deep learning to training, evaluating, saving and deploying neural networks with PyTorch on real-style tabular problems. The video lessons are in Arabic. All notebooks, code comments and datasets are in English.
@@ -131,7 +127,6 @@ deep-learning-with-pytorch/
 |   |-- subscription_churn_binary.csv
 |   |-- student_performance_multiclass.csv
 |   `-- telecom_services_multilabel.csv
-|-- assets/
 |-- requirements.txt
 |-- LICENSE
 `-- README.md
